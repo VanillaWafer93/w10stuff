@@ -8,4 +8,6 @@ public abstract class Vehicle
     }
     
     public abstract void Drive();
+
+    public abstract void Refule();
 }
